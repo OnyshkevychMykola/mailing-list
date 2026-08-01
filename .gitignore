@@ -1,0 +1,9 @@
+.env
+sessions/
+results.csv
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.idea/
